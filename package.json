@@ -65,7 +65,7 @@
     "concurrently": "^8.2.2",
     "eslint": "^8.56.0",
     "fs-extra": "^11.2.0",
-    "mocha": "^10.2.0",
+    "mocha": "file:../mocha",
     "mocha-junit-reporter": "^2.2.1",
     "mocha-sonarqube-reporter": "^1.0.2",
     "module-name": "^0.0.1-security",
