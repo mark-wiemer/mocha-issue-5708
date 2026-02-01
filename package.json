@@ -66,8 +66,6 @@
     "eslint": "^8.56.0",
     "fs-extra": "^11.2.0",
     "mocha": "file:../mocha",
-    "mocha-junit-reporter": "^2.2.1",
-    "mocha-sonarqube-reporter": "^1.0.2",
     "module-name": "^0.0.1-security",
     "moq.ts": "^10.0.8",
     "nodemon": "^3.0.2",
